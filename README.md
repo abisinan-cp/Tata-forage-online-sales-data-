@@ -1,55 +1,35 @@
 <div align="center">
 
-# 🎬 StreamNest Subscription Analytics
+# 🌍 Online Retail Sales Analysis
 
-**Turning a clean model into measures that answer real questions**
+**Answering CEO and CMO questions with Power BI**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
 
-<img width="900" height="420" alt="tata" src="https://github.com/user-attachments/assets/6883daec-a0dd-4c70-955c-fc06e8d30ca0" />
-
+<img width="900" height="420" alt="tatata" src="https://github.com/user-attachments/assets/6f6c4867-5214-48b1-8ce4-6a491bb2e61e" />
 </div>
 
-## 📌 Problem
-Growth has slowed, and each department calculates churn differently. The goal is to define each metric once in DAX and build a report leadership can act on.
+## ❓ Questions answered
+| # | Question | Visual |
+|---|---|---|
+| 1 | How does revenue change over time? | Line chart |
+| 2 | Which countries outside the UK earn the most? | Bar chart |
+| 3 | Who are the top customers by revenue? | Column chart |
+| 4 | Where is demand highest outside the UK? | Map |
 
-<img width="719" height="531" alt="1000295490 (2)" src="https://github.com/user-attachments/assets/464e7d2b-98f8-4fef-9b87-2448afc710ec" />
+## 🔢 Data
+541,909 transaction rows · 38 countries · December 2010 to December 2011
 
+## 💡 Highlights
+- Total revenue (returns included as negatives): **9.75M**
+- Top country outside the UK: **Netherlands**
 
-## ❓ Business questions
-1. How much revenue are we making, and is it growing?
-2. Which plans and channels are worth the money?
-3. How many subscribers are we losing, and who are they?
-4. What content is being watched?
-5. Are we hitting target?
+## 🧮 DAX
+`total revenue = SUMX('Online Retail', 'Online Retail'[Quantity] * 'Online Retail'[UnitPrice])`
 
-## 🗂️ Data
-Nine CSV files in a star schema: 3,000 customers, 34,651 billing lines, 42,352 viewing sessions and 4,200 support tickets.
-
-## 📊 Report pages
-1. Executive Summary
-2. Subscribers and Churn
-3. Content Performance
-4. Revenue and Simulation
-
-Plus tooltip, drillthrough and bookmark features.
-
-## 🧮 DAX skills
-Filter context, time intelligence, iterators, variables, ranking, Pareto, churn, LTV and CAC.
-
-## 💡 Key numbers
-| Metric | Value |
-|---|---|
-| Total revenue (including failed payments) | ₹1.257 Cr |
-| Cancelled subscribers | 610 of 3,000 |
-| Minutes watched | About 2.15M |
-
-
-
-## 📁 Files
-- `ABI_STREAMNEST.pbix`
-- `StreamNest_DAX_Data_Visualization.pptx`
+## 🚀 How to open
+Download the `.pbix` file and open it in Power BI Desktop.
 
 ## 👤 Author
-**Abisinan CP** · [GitHub](https://github.com/abisinan-cp)
+**Abisinan CP** · [GitHub](https://github.com/abisinan-cp) · [Email](mailto:abisinan.cp@gmail.com)
